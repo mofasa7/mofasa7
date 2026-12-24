@@ -16,9 +16,9 @@ A webcam game that helps children learn body awareness through movement and play
 
 ### 3D Virtual Art Gallery
 
-**Interactive 3D development** · Computer graphics
+**Co-creator & Developer** · Two-person project
 
-A walkable browser museum with eight paintings, cinematic camera focus and interactive artwork details. I worked on the 3D environment, lighting, navigation and viewing interactions. When the live painting API returned **403 Forbidden**, we bundled the paintings locally to restore reliable loading.
+I co-created and developed this interactive museum from scratch with one teammate, combining eight paintings, first-person exploration, lighting and cinematic artwork views. When the live painting API returned **403 Forbidden**, we bundled the paintings locally to restore reliable loading.
 
 **JavaScript · Three.js · WebGL · dat.gui**
 
