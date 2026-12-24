@@ -23,3 +23,13 @@ I co-created and developed this interactive museum from scratch with one teammat
 **JavaScript · Three.js · WebGL · dat.gui**
 
 [View project ↗](https://github.com/mofasa7/3d-virtual-art-gallery)
+
+### Stillroom · Esthete Atelier
+
+**Creator & Developer** · AI-assisted creative tools
+
+A local-first photo and video grading editor. I used AI-assisted analysis of before-and-after edits and adjustment settings to explore Lightroom-inspired color transformations, then developed an independent GPU-based editing workflow with comparison, saved recipes and export.
+
+**React · TypeScript · WebGL2 · WebCodecs · Mediabunny**
+
+[View project ↗](https://github.com/mofasa7/stillroom)
