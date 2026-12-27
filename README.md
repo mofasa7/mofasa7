@@ -33,3 +33,13 @@ A local-first photo and video grading editor. I used AI-assisted analysis of bef
 **React · TypeScript · WebGL2 · WebCodecs · Mediabunny**
 
 [View project ↗](https://github.com/mofasa7/stillroom)
+
+### Obesity Data Analysis
+
+**Exploratory data analysis** · Coursework
+
+An analysis of eating habits, physical activity and seven obesity categories using the UCI dataset. My work covers data-quality checks, duplicate handling, distribution analysis and visual comparisons, with careful interpretation of synthetic records and questionnaire codes.
+
+**Python · pandas · Matplotlib · Jupyter**
+
+[View project ↗](https://github.com/mofasa7/obesity-data-analysis)
