@@ -43,3 +43,13 @@ An analysis of eating habits, physical activity and seven obesity categories usi
 **Python · pandas · Matplotlib · Jupyter**
 
 [View project ↗](https://github.com/mofasa7/obesity-data-analysis)
+
+### Wasser · Water Consumption UX
+
+**UX Design & Prototyping** · Mensch-Maschine-Interaktion · HTW Berlin
+
+A team coursework project exploring how clear feedback can encourage more conscious water use. Combines user-centered design, Figma mockups and a clickable simulation with consumption charts, daily goals and saving tips.
+
+**Figma · HTML · CSS · JavaScript**
+
+[View project ↗](https://github.com/mofasa7/water-consumption-ux)
