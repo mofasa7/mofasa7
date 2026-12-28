@@ -52,4 +52,4 @@ A team coursework project exploring how clear feedback can encourage more consci
 
 **Figma · HTML · CSS · JavaScript**
 
-[View project ↗](https://github.com/mofasa7/water-consumption-ux)
+[View project ↗](https://github.com/mofasa7/water-consumption-ux) · [Try the demo ↗](https://mofasa7.github.io/water-consumption-ux/simulation/)
