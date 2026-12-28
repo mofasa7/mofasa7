@@ -53,3 +53,13 @@ A team coursework project exploring how clear feedback can encourage more consci
 **Figma · HTML · CSS · JavaScript**
 
 [View project ↗](https://github.com/mofasa7/water-consumption-ux) · [Try the demo ↗](https://mofasa7.github.io/water-consumption-ux/simulation/)
+
+### HTW Berlin Computer Museum
+
+**Student Developer & Contributor** · University platform · Collaborative project
+
+I contributed interactive educational exhibits to the HTW Computer Museum website: a step-by-step Napier’s rods demo and a ferrite-core memory lesson with a narrated video and working simulation, supported by automated model tests and documentation.
+
+**JavaScript · Blade · HTML · CSS** · Within a Laravel / Livewire platform
+
+[My contributions ↗](https://github.com/mofasa7/computer-museum-contributions) · [Main organization ↗](https://github.com/htwb-computermuseum) · [Live showcase ↗](https://mofasa7.github.io/computer-museum-contributions/)
