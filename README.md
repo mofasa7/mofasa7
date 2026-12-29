@@ -8,9 +8,9 @@ I enjoy figuring out what makes a task harder or more time-consuming than it nee
 
 ### Languages
 
-#### Arabic (native)
-#### English (C1)
-#### German (C1)
+##### Arabic (native)
+##### English (C1)
+##### German (C1)
 
 ## Focus
 
