@@ -46,4 +46,4 @@ German (C1)
 
 ## Contact
 
-I’m happy to talk about the projects or working-student opportunities. [Find me on GitHub](https://github.com/mofasa7).
+I’m happy to talk about the projects or working-student opportunities. [Connect on LinkedIn](https://www.linkedin.com/in/mohammed-a-a16936404/) · [Find me on GitHub](https://github.com/mofasa7)
