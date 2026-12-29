@@ -8,11 +8,11 @@ I enjoy figuring out what slows people down and building tools that make their w
 
 ### Languages
 
-<h3>
+<h4>
 Arabic (native)<br>
 English (C1)<br>
 German (C1)
-</h3>
+</h4>
 
 ## Focus
 
