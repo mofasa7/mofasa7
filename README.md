@@ -4,13 +4,15 @@
 
 I’m a fourth-semester IKG student at HTW Berlin and am looking for a working-student (Werkstudent) role in software engineering, IT, or AI automation. Through coursework, team projects, and client work, I’ve built interactive applications, worked with data, and turned requirements into features I could test and refine.
 
-I enjoy figuring out what makes a task harder or more time-consuming than it needs to be. That could mean improving an interface, making information easier to find, or writing a program to handle a repetitive step. I’m interested in choosing an approach that fits how people work and how their data needs to be handled.
+I enjoy figuring out what slows people down and building tools that make their work easier.
 
 ### Languages
 
-##### Arabic (native)
-##### English (C1)
-##### German (C1)
+<h3>
+Arabic (native)<br>
+English (C1)<br>
+German (C1)
+</h3>
 
 ## Focus
 
