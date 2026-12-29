@@ -36,9 +36,13 @@ German (C1)
 ![Java](https://img.shields.io/badge/Java-B45309?style=for-the-badge&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/Python-306998?style=for-the-badge&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-256D85?style=for-the-badge) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
 
+**Web development**
+
+![HTML5](https://img.shields.io/badge/HTML5-B83A1B?style=for-the-badge&logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS-663399?style=for-the-badge&logo=css&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-333333?style=for-the-badge&logo=nextdotjs&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-35733A?style=for-the-badge&logo=nodedotjs&logoColor=white) ![REST APIs](https://img.shields.io/badge/REST%20APIs-315C72?style=for-the-badge)
+
 **Libraries and tools**
 
-![Three.js](https://img.shields.io/badge/Three.js-363952?style=for-the-badge&logo=threedotjs&logoColor=white) ![pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white) ![Git](https://img.shields.io/badge/Git-C53C24?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-4B3D80?style=for-the-badge&logo=github&logoColor=white) ![Jupyter](https://img.shields.io/badge/Jupyter-A93B0B?style=for-the-badge&logo=jupyter&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Three.js](https://img.shields.io/badge/Three.js-363952?style=for-the-badge&logo=threedotjs&logoColor=white) ![pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white) ![Git](https://img.shields.io/badge/Git-C53C24?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-4B3D80?style=for-the-badge&logo=github&logoColor=white) ![Jupyter](https://img.shields.io/badge/Jupyter-A93B0B?style=for-the-badge&logo=jupyter&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-0969A8?style=for-the-badge&logo=docker&logoColor=white)
 
 ## Contact
 
