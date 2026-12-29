@@ -10,34 +10,12 @@ I’m a student at **HTW Berlin** looking for a **working-student (Werkstudent) 
 
 ## Selected projects
 
-### [HTW Berlin Computer Museum](https://github.com/mofasa7/computer-museum-contributions)
-*University team project · JavaScript, Blade, CSS*
-
-I developed two interactive exhibits for the museum website: a step-by-step Napier’s rods calculator and a ferrite-core memory simulation with a narrated lesson. I added model tests and documented both features.
-
-[Try the exhibits](https://mofasa7.github.io/computer-museum-contributions/) · [Museum organization](https://github.com/htwb-computermuseum)
-
-### [Stillroom](https://github.com/mofasa7/stillroom)
-*Personal project · TypeScript, React, WebGL2, WebCodecs*
-
-A browser editor for grading photos and videos locally. I built the adjustment, comparison and export workflows around a shared renderer, with AI-assisted implementation and iteration.
-
-### [3D Virtual Art Gallery](https://github.com/mofasa7/3d-virtual-art-gallery)
-*Two-person project · JavaScript, Three.js, WebGL*
-
-I co-developed a first-person gallery with interactive artwork and camera transitions. When the painting API returned 403 errors, we switched to bundled artwork so the gallery could load independently.
-
-[Try the WebXR gallery](https://mofasa7.github.io/3d-virtual-art-gallery/webxr/)
-
-### [Body Explorer](https://github.com/NUI-Body-Recognition-System/body-explorer-mvp)
-*Student team project · JavaScript, MediaPipe, Three.js*
-
-A webcam game that helps children learn body parts through movement. I came up with the original idea, led the research and contributed requirements and design decisions.
-
-### [Obesity Data Analysis](https://github.com/mofasa7/obesity-data-analysis)
-*Team coursework · Python, pandas, Matplotlib, Jupyter*
-
-I checked data quality, handled duplicate records and visualized eating habits and physical activity across dataset categories. The notebook documents how synthetic records limit interpretation.
+- **[Ghallab Technology GmbH](https://github.com/mofasa7/ghallab-material-analysis)** · Ongoing paid client project. I’m developing a material analysis tool. [Company website](https://ghallab-technology.com/)
+- **[HTW Berlin Computer Museum](https://github.com/mofasa7/computer-museum-contributions)** · I built and tested interactive exhibits on Napier’s rods and ferrite-core memory. [Live demos](https://mofasa7.github.io/computer-museum-contributions/) · [Museum organization](https://github.com/htwb-computermuseum)
+- **[Stillroom](https://github.com/mofasa7/stillroom)** · I built the adjustment, comparison, and export workflows for a local photo and video grading tool.
+- **[3D Virtual Art Gallery](https://github.com/mofasa7/3d-virtual-art-gallery)** · I co-developed a first-person Three.js gallery with interactive artwork and camera transitions. [WebXR demo](https://mofasa7.github.io/3d-virtual-art-gallery/webxr/)
+- **[Body Explorer](https://github.com/NUI-Body-Recognition-System/body-explorer-mvp)** · I came up with the original idea and led the research for a webcam game that helps children learn body parts through movement.
+- **[Obesity Data Analysis](https://github.com/mofasa7/obesity-data-analysis)** · I checked data quality and visualized eating habits and physical activity with Python.
 
 ## Technologies I’ve used
 
