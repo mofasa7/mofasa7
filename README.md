@@ -2,7 +2,11 @@
 
 I’m a student at **HTW Berlin** looking for a **working-student (Werkstudent) role in software development or IT in Berlin**.
 
-I build browser tools, interactive exhibits and Python notebooks. In team projects, I’ve helped turn ideas into demos, documented requirements and tested the parts I worked on.
+## Focus
+
+- Write readable, maintainable code and test the behavior users rely on.
+- Make technical ideas easier to explore through interactive exhibits and simulations.
+- Build practical browser tools for creative work, including photo and video editing.
 
 ## Selected projects
 
@@ -28,7 +32,7 @@ I co-developed a first-person gallery with interactive artwork and camera transi
 ### [Body Explorer](https://github.com/NUI-Body-Recognition-System/body-explorer-mvp)
 *Student team project · JavaScript, MediaPipe, Three.js*
 
-A webcam game that helps children learn body parts through movement. I proposed the concept, coordinated the team’s research and contributed requirements and design decisions.
+A webcam game that helps children learn body parts through movement. I came up with the original idea, led the research and contributed requirements and design decisions.
 
 ### [Obesity Data Analysis](https://github.com/mofasa7/obesity-data-analysis)
 *Team coursework · Python, pandas, Matplotlib, Jupyter*
