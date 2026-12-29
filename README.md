@@ -1,65 +1,50 @@
 # Mohammed Al-Sanabani
 
-HTW Berlin student building interactive experiences, web applications and intelligent systems.
+I’m a student at **HTW Berlin** looking for a **working-student (Werkstudent) role in software development or IT in Berlin**.
+
+I build browser tools, interactive exhibits and Python notebooks. In team projects, I’ve helped turn ideas into demos, documented requirements and tested the parts I worked on.
 
 ## Selected projects
 
-### Body Explorer
+### [HTW Berlin Computer Museum](https://github.com/mofasa7/computer-museum-contributions)
+*University team project · JavaScript, Blade, CSS*
 
-**Idea Creator & Research Lead** · Educational technology · Team project
+I developed two interactive exhibits for the museum website: a step-by-step Napier’s rods calculator and a ferrite-core memory simulation with a narrated lesson. I added model tests and documented both features.
 
-A webcam game that helps children learn body awareness through movement and play. I originated the concept and led the research, motivated by children with limited opportunities for guided learning at home. My contributions included non-functional requirements and shared architecture and recognition work.
+[Try the exhibits](https://mofasa7.github.io/computer-museum-contributions/) · [Museum organization](https://github.com/htwb-computermuseum)
 
-**JavaScript · MediaPipe · Three.js · Vite**
+### [Stillroom](https://github.com/mofasa7/stillroom)
+*Personal project · TypeScript, React, WebGL2, WebCodecs*
 
-[View project ↗](https://github.com/NUI-Body-Recognition-System/body-explorer-mvp)
+A browser editor for grading photos and videos locally. I built the adjustment, comparison and export workflows around a shared renderer, with AI-assisted implementation and iteration.
 
-### 3D Virtual Art Gallery
+### [3D Virtual Art Gallery](https://github.com/mofasa7/3d-virtual-art-gallery)
+*Two-person project · JavaScript, Three.js, WebGL*
 
-**Co-creator & Developer** · Two-person project
+I co-developed a first-person gallery with interactive artwork and camera transitions. When the painting API returned 403 errors, we switched to bundled artwork so the gallery could load independently.
 
-I co-created and developed this interactive museum from scratch with one teammate, combining eight paintings, first-person exploration, lighting and cinematic artwork views. When the live painting API returned **403 Forbidden**, we bundled the paintings locally to restore reliable loading.
+[Try the WebXR gallery](https://mofasa7.github.io/3d-virtual-art-gallery/webxr/)
 
-**JavaScript · Three.js · WebGL · dat.gui**
+### [Body Explorer](https://github.com/NUI-Body-Recognition-System/body-explorer-mvp)
+*Student team project · JavaScript, MediaPipe, Three.js*
 
-[View project ↗](https://github.com/mofasa7/3d-virtual-art-gallery)
+A webcam game that helps children learn body parts through movement. I proposed the concept, coordinated the team’s research and contributed requirements and design decisions.
 
-### Stillroom · Esthete Atelier
+### [Obesity Data Analysis](https://github.com/mofasa7/obesity-data-analysis)
+*Team coursework · Python, pandas, Matplotlib, Jupyter*
 
-**Creator & Developer** · AI-assisted creative tools
+I checked data quality, handled duplicate records and visualized eating habits and physical activity across dataset categories. The notebook documents how synthetic records limit interpretation.
 
-A local-first photo and video grading editor. I used AI-assisted analysis of before-and-after edits and adjustment settings to explore Lightroom-inspired color transformations, then developed an independent GPU-based editing workflow with comparison, saved recipes and export.
+## Technologies I’ve used
 
-**React · TypeScript · WebGL2 · WebCodecs · Mediabunny**
+**Languages**
 
-[View project ↗](https://github.com/mofasa7/stillroom)
+![JavaScript](https://img.shields.io/badge/JavaScript-263746?style=flat&logo=javascript&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-263746?style=flat&logo=typescript&logoColor=white) ![Python](https://img.shields.io/badge/Python-263746?style=flat&logo=python&logoColor=white)
 
-### Obesity Data Analysis
+**Libraries and tools**
 
-**Exploratory data analysis** · Coursework
+![React](https://img.shields.io/badge/React-263746?style=flat&logo=react&logoColor=white) ![Three.js](https://img.shields.io/badge/Three.js-263746?style=flat&logo=threedotjs&logoColor=white) ![pandas](https://img.shields.io/badge/pandas-263746?style=flat&logo=pandas&logoColor=white) ![Git](https://img.shields.io/badge/Git-263746?style=flat&logo=git&logoColor=white) ![Jupyter](https://img.shields.io/badge/Jupyter-263746?style=flat&logo=jupyter&logoColor=white)
 
-An analysis of eating habits, physical activity and seven obesity categories using the UCI dataset. My work covers data-quality checks, duplicate handling, distribution analysis and visual comparisons, with careful interpretation of synthetic records and questionnaire codes.
+## Contact
 
-**Python · pandas · Matplotlib · Jupyter**
-
-[View project ↗](https://github.com/mofasa7/obesity-data-analysis)
-
-### Wasser · Water Consumption UX
-
-**UX Design & Prototyping** · Mensch-Maschine-Interaktion · HTW Berlin
-
-A team coursework project exploring how clear feedback can encourage more conscious water use. Combines user-centered design, Figma mockups and a clickable simulation with consumption charts, daily goals and saving tips.
-
-**Figma · HTML · CSS · JavaScript**
-
-[View project ↗](https://github.com/mofasa7/water-consumption-ux) · [Try the demo ↗](https://mofasa7.github.io/water-consumption-ux/simulation/)
-
-### HTW Berlin Computer Museum
-
-**Student Developer & Contributor** · University platform · Collaborative project
-
-I contributed interactive educational exhibits to the HTW Computer Museum website: a step-by-step Napier’s rods demo and a ferrite-core memory lesson with a narrated video and working simulation, supported by automated model tests and documentation.
-
-**JavaScript · Blade · HTML · CSS** · Within a Laravel / Livewire platform
-
-[My contributions ↗](https://github.com/mofasa7/computer-museum-contributions) · [Main organization ↗](https://github.com/htwb-computermuseum) · [Live showcase ↗](https://mofasa7.github.io/computer-museum-contributions/)
+I’m happy to talk about the projects or working-student opportunities. [Find me on GitHub](https://github.com/mofasa7).
