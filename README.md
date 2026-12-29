@@ -39,11 +39,11 @@ I checked data quality, handled duplicate records and visualized eating habits a
 
 **Languages**
 
-![JavaScript](https://img.shields.io/badge/JavaScript-263746?style=flat&logo=javascript&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-263746?style=flat&logo=typescript&logoColor=white) ![Python](https://img.shields.io/badge/Python-263746?style=flat&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white) ![Python](https://img.shields.io/badge/Python-306998?style=for-the-badge&logo=python&logoColor=white)
 
 **Libraries and tools**
 
-![React](https://img.shields.io/badge/React-263746?style=flat&logo=react&logoColor=white) ![Three.js](https://img.shields.io/badge/Three.js-263746?style=flat&logo=threedotjs&logoColor=white) ![pandas](https://img.shields.io/badge/pandas-263746?style=flat&logo=pandas&logoColor=white) ![Git](https://img.shields.io/badge/Git-263746?style=flat&logo=git&logoColor=white) ![Jupyter](https://img.shields.io/badge/Jupyter-263746?style=flat&logo=jupyter&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black) ![Three.js](https://img.shields.io/badge/Three.js-363952?style=for-the-badge&logo=threedotjs&logoColor=white) ![pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white) ![Git](https://img.shields.io/badge/Git-C53C24?style=for-the-badge&logo=git&logoColor=white) ![Jupyter](https://img.shields.io/badge/Jupyter-A93B0B?style=for-the-badge&logo=jupyter&logoColor=white)
 
 ## Contact
 
