@@ -33,9 +33,6 @@ I enjoy figuring out what makes a task harder or more time-consuming than it nee
 
 ![Java](https://img.shields.io/badge/Java-B45309?style=for-the-badge&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/Python-306998?style=for-the-badge&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-256D85?style=for-the-badge) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
-**Concepts**
-
-Object-oriented programming · Data structures · Algorithms
 
 **Libraries and tools**
 
